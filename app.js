@@ -18,6 +18,6 @@ app.get("/", async (req, res) => {
     }
 });
 
-app.listen(3000, () => {
-    console.log("http://localhost:3000 で起動中");
+app.listen(30096, () => {
+    console.log("起動中");
 });
